@@ -1,0 +1,1 @@
+Serial communication, programming the arduino with avrdude from rpi
