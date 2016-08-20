@@ -1,1 +1,2 @@
-Powering the RPI+arduino with a 12V battery
+We like the engines to have any power source, but the Raspberry Pi 2 needs 5V and the Ardunia Pro Mini uses 3.3V. This means that we need to lower the voltage. Since the Raspberry Pi 2 has a 3.3V regulator that also could power the Arduino we only need to focus on deliver 5V.
+The way that we built is around a linear step-down-converter that you could power with between 6V and 18V. The battery is directly attached to the H-bridge and also to the step-down-converter. We have adjusted the step-down-converter to output 5V, which in turn is connected to the 5V on the GPIO pin to avoid having an USB connection.
