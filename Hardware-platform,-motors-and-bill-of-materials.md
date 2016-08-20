@@ -1,1 +1,0 @@
-Platform,motors, Arduino mini pro,hbridge, rpi2, joystick
