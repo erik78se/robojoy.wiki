@@ -1,0 +1,1 @@
+About setting up the OS and ROS
